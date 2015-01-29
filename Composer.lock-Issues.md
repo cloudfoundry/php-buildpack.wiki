@@ -18,7 +18,7 @@ Your requirements could not be resolved to an installable set of packages.
 ```
 
 ## The fix
-This bug occurs because you don't have a version of php that satisfies by your composer.json or .lock
+This bug occurs because you don't have a version of php that satisfies your composer.json or .lock
 
 Update local php to satisfy your version requirement, or reduce your version requirement so it is satisfied by your local php.
 
