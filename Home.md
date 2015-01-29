@@ -2,5 +2,5 @@ Welcome to the php-buildpack wiki!
 
 # Knowledgebase
 
-* [Default timezone exception](Timezone-Issues)
-* [Stable php dependency error](Composer.Lock-Issues)
+* [Timezone Issues](Timezone-Issues)
+* [Composer.lock Issues](Composer.Lock-Issues)
